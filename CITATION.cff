@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below.
+title: "Civil War (U.S.) Era Financial and Economic Data"
+type: dataset
+authors:
+  - family-names: Arnold
+    given-names: Jeffrey B.
+version: 9.0.0
+repository-code: https://github.com/jrnold/civil_war_era_findata
+license: ODC-By-1.0
+keywords:
+  - American Civil War
+  - economic history
+  - financial data
+  - data package
+abstract: >-
+  Miscellaneous financial and economic datasets from the period around the U.S. Civil War, gathered
+  from a variety of sources. It is not a complete collection of available data, but consists of some
+  datasets collected for the author's own research. It follows the Data Package standard.
