@@ -3,6 +3,8 @@
 [![Data: ODC-BY](https://img.shields.io/badge/data-ODC--BY-lightgrey.svg)](http://opendatacommons.org/licenses/by/)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 
+**Status: stable.** Data complete; corrections welcome.
+
 Miscellaneous financial and economic datasets from the period around the U.S. Civil War gathered from a variety of sources.
 
 This is by no means a complete collection of available data, but consists of some datasets that I found or collected for my own research.
